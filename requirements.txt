@@ -1,0 +1,4 @@
+﻿langchain-mistralai
+python-dotenv
+langchain
+langgraph
